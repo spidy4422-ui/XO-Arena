@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play a modern two-player Tic-Tac-Toe game.">
+    <title>Tic Tac Toe | XO Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">XO</div>
+            <div>
+                <h1>XO Arena</h1>
+                <p>THE CLASSIC GAME, REIMAGINED</p>
+            </div>
+        </div>
+        <span class="game-badge">2 PLAYER GAME</span>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="eyebrow">READY FOR A CHALLENGE?</span>
+            <h2>Let's Play <span>Tic Tac Toe</span></h2>
+            <p>Challenge your friend and see who rules the board.</p>
+        </section>
+
+        <section class="game-panel">
+
+            <div class="scoreboard">
+                <div class="player-score active" id="playerX">
+                    <div class="player-symbol x-symbol">X</div>
+                    <div>
+                        <p>PLAYER 1</p>
+                        <h3>Player X</h3>
+                        <span id="scoreX">0 Wins</span>
+                    </div>
+                </div>
+
+                <div class="vs">VS</div>
+
+                <div class="player-score" id="playerO">
+                    <div class="player-symbol o-symbol">O</div>
+                    <div>
+                        <p>PLAYER 2</p>
+                        <h3>Player O</h3>
+                        <span id="scoreO">0 Wins</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-status" id="gameStatus">
+                <span class="status-dot"></span>
+                Player X's Turn
+            </div>
+
+            <div class="game-board" id="gameBoard">
+                <button class="cell" data-index="0" aria-label="Cell 1"></button>
+                <button class="cell" data-index="1" aria-label="Cell 2"></button>
+                <button class="cell" data-index="2" aria-label="Cell 3"></button>
+                <button class="cell" data-index="3" aria-label="Cell 4"></button>
+                <button class="cell" data-index="4" aria-label="Cell 5"></button>
+                <button class="cell" data-index="5" aria-label="Cell 6"></button>
+                <button class="cell" data-index="6" aria-label="Cell 7"></button>
+                <button class="cell" data-index="7" aria-label="Cell 8"></button>
+                <button class="cell" data-index="8" aria-label="Cell 9"></button>
+            </div>
+
+            <div class="game-actions">
+                <button class="reset-btn" id="resetBtn">
+                    ↻ Restart Round
+                </button>
+                <button class="new-game-btn" id="newGameBtn">
+                    New Game
+                </button>
+            </div>
+
+        </section>
+
+        <section class="instructions">
+            <h3>How to Play</h3>
+            <p>Take turns placing X and O on the board. The first player to get three symbols in a row, column, or diagonal wins!</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 XO Arena. Made for fun and friendly competition.</p>
+    </footer>
+
+</body>
+</html>
